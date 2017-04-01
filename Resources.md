@@ -6,6 +6,7 @@
 # JWT : 
 
 * [Secure Your React & Redux App with JWT (Auth0)](https://auth0.com/blog/secure-your-react-and-redux-app-with-jwt-authentication/)
+* [Building a React/Redux App with JSON Web Token (JWT) Authentication](http://blog.slatepeak.com/build-a-react-redux-app-with-json-web-token-jwt-authentication/)
 
 # React & Redux :
 
