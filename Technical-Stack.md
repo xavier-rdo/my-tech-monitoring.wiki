@@ -1,6 +1,5 @@
 - Storage : Postgres
 - Backend : Node.js / Express
-- Authentication : JWT
 - Virtualized dev. env (Postgres, Elastic Search) : Docker
 - Frontend : Webpack, React, Redux, Create-React-App
 - Tests : Enzyme, Jest
