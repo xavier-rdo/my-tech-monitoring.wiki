@@ -17,3 +17,4 @@
     - REST API
     - CORS (Cross Origin Resource Sharing)
     - Server Side Rendering
+    - JWT authorizations
