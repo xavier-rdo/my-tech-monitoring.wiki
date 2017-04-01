@@ -4,3 +4,4 @@
 - Frontend : Webpack, React, Redux, Create-React-App
 - Tests : Enzyme, Jest
 - Search engine : ElasticSearch
+- CSS : [Bootstrap](http://getbootstrap.com/getting-started/#download-cdn)
