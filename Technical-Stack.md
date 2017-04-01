@@ -4,4 +4,4 @@
 - Virtualized dev. env (Postgres, Elastic Search) : Docker
 - Frontend : Webpack, React, Redux, Create-React-App
 - Tests : Enzyme, Jest
-- Search : ElasticSearch
+- Search engine : ElasticSearch
