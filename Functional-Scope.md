@@ -10,6 +10,10 @@
     - Login/authorization
     - Search engine
     - Tag filtering
-    - REST Api
     - File uploads to Backend
+
+# Technical considerations : 
+
+    - REST API
+    - CORS (Cross Origin Resource Sharing)
     - Server Side Rendering
