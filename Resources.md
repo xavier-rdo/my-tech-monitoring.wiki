@@ -9,6 +9,10 @@
 * [Building a React/Redux App with JSON Web Token (JWT) Authentication](http://blog.slatepeak.com/build-a-react-redux-app-with-json-web-token-jwt-authentication/)
 * [Securing React Redux Apps With JWT Tokens (by rajaraodv)](https://medium.com/@rajaraodv/securing-react-redux-apps-with-jwt-tokens-fcfe81356ea0)
 
+# Node.js & Express
+
+* [React & Redux #01. Project Setup: Serve index.html with ExpressJS (Youtube)](https://www.youtube.com/watch?v=yoJuOs-niIc)
+
 # React & Redux :
 
 * [Redux official](http://redux.js.org)
