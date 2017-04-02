@@ -11,7 +11,7 @@
 
 # Node.js & Express
 
-* [React & Redux #01. Project Setup: Serve index.html with ExpressJS (Youtube)](https://www.youtube.com/watch?v=yoJuOs-niIc)
+* [React & Redux #01. Project Setup: Serve index.html with ExpressJS (Youtube series by Rem Zolotykh)](https://www.youtube.com/watch?v=yoJuOs-niIc)
 * [Node.js & PostgreSQL example (Promise-based)](http://mherman.org/blog/2016/03/13/designing-a-restful-api-with-node-and-postgres/)
 
 # React & Redux :
