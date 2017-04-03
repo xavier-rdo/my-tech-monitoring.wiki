@@ -20,10 +20,10 @@
     </tr>
     <tr>
       <td>PostgreSQL</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>pg-promise</td>
+      <td>Promises/A+ interface for PostgreSQL</td>
+      <td><a href="https://github.com/vitaly-t/pg-promise" target="_blank">vitaly-t/pg-promise</a></td>
+      <td>1,000+</td>
     </tr>
     <tr>
       <td>PostgreSQL</td>
@@ -34,3 +34,5 @@
     </tr>
   </tbody>
 </table>
+
+Last update: April 2017
