@@ -13,7 +13,7 @@
   <tbody>
     <tr>
       <td>Authentication</td>
-      <td>[passport.js](http://passportjs.org/)</td>
+      <td><a href="http://passportjs.org/" target="_blank">passport.js</a></td>
       <td>Simple, unobtrusive authentication for Node.js</td>
       <td>https://github.com/jaredhanson/passport</td>
       <td>10,000+</td>
