@@ -18,5 +18,19 @@
       <td><a href="https://github.com/jaredhanson/passport" target="_blank">jaredhanson/passport</a></td>
       <td>10,000+</td>
     </tr>
+    <tr>
+      <td>PostgreSQL</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>PostgreSQL</td>
+      <td>node-postgres</td>
+      <td>PostgreSQL client for node.js</td>
+      <td><a href="https://github.com/brianc/node-postgres" target="_blank">brianc/node-postgres</a></td>
+      <td>4,500+</td>
+    </tr>
   </tbody>
 </table>
