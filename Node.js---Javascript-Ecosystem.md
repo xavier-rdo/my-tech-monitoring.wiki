@@ -1,0 +1,22 @@
+# Node.js / Javascript ecosystem
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Library</th>
+      <th>Descr.</th>
+      <th>Github</th>
+      <th>:star:</th>
+    </tr>  
+  </thead>
+  <tbody>
+    <tr>
+      <td>Authentication</td>
+      <td>[passport.js](http://passportjs.org/)</td>
+      <td>Simple, unobtrusive authentication for Node.js</td>
+      <td>https://github.com/jaredhanson/passport</td>
+      <td>10,000+</td>
+    </tr>
+  </tbody>
+</table>
