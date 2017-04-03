@@ -4,6 +4,7 @@
     - Technical Resources : title, baseline, resourceLink, private notes, tags, illustration (img)
     - Resource tags
     - Resource private notes
+    - Tools (Framework, libs, Languages, etc.). A technical resource can deal with many tools (m:m)
 
 # Functionalities : 
 
