@@ -39,6 +39,20 @@
       <td><a href="https://github.com/vitaly-t/pg-promise" target="_blank">vitaly-t/pg-promise</a></td>
       <td>1,000+</td>
     </tr>
+    <tr>
+      <td>Express, Node, Api, REST</td>
+      <td><a href="https://loopback.io/" target="_blank">LoopBack</a></td>
+      <td>The Node.js API Framework</td>
+      <td><a href="https://github.com/strongloop/loopback/#" target="_blank">strongloop/loopback</a></td>
+      <td>8,500+</td>
+    </tr>
+    <tr>
+      <td>Features</td>
+      <td><a href="#" target="_blank">&lt;lib-name&gt;</a></td>
+      <td>Template for next row</td>
+      <td><a href="#" target="_blank">&lt;vendor&gt;/&lt;project&gt;</a></td>
+      <td>1,000+</td>
+    </tr>
   </tbody>
 </table>
 
