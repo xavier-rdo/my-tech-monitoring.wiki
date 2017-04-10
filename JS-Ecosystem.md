@@ -54,6 +54,13 @@
       <td>~30,000</td>
     </tr>
     <tr>
+      <td>React, Redux, Saga</td>
+      <td><a href="https://redux-saga.github.io/redux-saga/index.html" target="_blank">Redux-Saga</a></td>
+      <td>An alternative side effect model for Redux apps</td>
+      <td><a href="https://github.com/redux-saga/redux-saga" target="_blank">redux-saga/redux-saga</a></td>
+      <td>7,000+</td>
+    </tr>
+    <tr>
       <td>Features</td>
       <td><a href="#" target="_blank">&lt;lib-name&gt;</a></td>
       <td>Template for next row</td>
