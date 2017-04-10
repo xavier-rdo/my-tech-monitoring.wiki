@@ -47,6 +47,13 @@
       <td>8,500+</td>
     </tr>
     <tr>
+      <td>Redux</td>
+      <td><a href="http://redux.js.org/" target="_blank">Redux</a></td>
+      <td>Predictable state container for JavaScript apps</td>
+      <td><a href="https://github.com/reactjs/redux" target="_blank">reactjs/redux</a></td>
+      <td>~30,000</td>
+    </tr>
+    <tr>
       <td>Features</td>
       <td><a href="#" target="_blank">&lt;lib-name&gt;</a></td>
       <td>Template for next row</td>
