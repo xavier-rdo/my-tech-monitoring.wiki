@@ -15,6 +15,7 @@
 * [Node.js & PostgreSQL example (Promise-based)](http://mherman.org/blog/2016/03/13/designing-a-restful-api-with-node-and-postgres/)
 * [Modular route handlers (Express Official)](http://expressjs.com/en/guide/routing.html#express-router)
 * [Middleware examples for user context (logged in ? Admin ? etc.)](https://github.com/mediapolis/digitopia-example/tree/master/server/middleware)
+* [File upload with React.js and Node.js](https://medium.com/ecmastack/uploading-files-with-react-js-and-node-js-e7e6b707f4ef)
 
 # React & Redux :
 
@@ -27,3 +28,4 @@
 * [Securing React Redux Apps With JWT Tokens (by rajaraodv)](https://medium.com/@rajaraodv/securing-react-redux-apps-with-jwt-tokens-fcfe81356ea0)
 * [React & Redux app (by rajaraodv on Github)](https://github.com/rajaraodv/react-redux-blog)
 * [CRUD with Redux (mini video series by Rem Zolotykh)](https://remzolotykh.net/tag/crud-with-redux/)
+* [File upload with React.js and Node.js](https://medium.com/ecmastack/uploading-files-with-react-js-and-node-js-e7e6b707f4ef)
