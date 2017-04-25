@@ -61,6 +61,13 @@
       <td>7,000+</td>
     </tr>
     <tr>
+      <td>Node.js, API, REST</td>
+      <td><a href="http://restify.com/" target="_blank">Restify</a></td>
+      <td>Build REST web services with Node.js</td>
+      <td><a href="https://github.com/restify/node-restify" target="_blank">restify/node-restify</a></td>
+      <td>6,600+</td>
+    </tr>
+    <tr>
       <td>Features</td>
       <td><a href="#" target="_blank">&lt;lib-name&gt;</a></td>
       <td>Template for next row</td>
