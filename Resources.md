@@ -29,3 +29,4 @@
 * [React & Redux app (by rajaraodv on Github)](https://github.com/rajaraodv/react-redux-blog)
 * [CRUD with Redux (mini video series by Rem Zolotykh)](https://remzolotykh.net/tag/crud-with-redux/)
 * [File upload with React.js and Node.js](https://medium.com/ecmastack/uploading-files-with-react-js-and-node-js-e7e6b707f4ef)
+* [Redux 4 Ways](https://medium.com/react-native-training/redux-4-ways-95a130da0cdc) : Implementations of Thunk vs Saga vs Observable vs Redux Promise Middleware in 10 minutes.
