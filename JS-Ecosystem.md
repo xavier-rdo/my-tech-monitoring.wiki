@@ -12,6 +12,13 @@
   </thead>
   <tbody>
     <tr>
+      <td>PostgreSQL, ORM</td>
+      <td><a href="http://bookshelfjs.org/" target="_blank">Bookshelf.js</a></td>
+      <td>Bookshelf is a JavaScript ORM for Node.js, built on the Knex SQL query builder.</td>
+      <td><a href="https://github.com/tgriesser/bookshelf/" target="_blank">tgriesser/bookshelf</a></td>
+      <td>4,000+</td>
+    </tr>
+    <tr>
       <td>Authentication</td>
       <td><a href="http://passportjs.org/" target="_blank">passport.js</a></td>
       <td>Simple, unobtrusive authentication for Node.js</td>
