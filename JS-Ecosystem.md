@@ -68,6 +68,13 @@
       <td>6,600+</td>
     </tr>
     <tr>
+      <td>PostgreSQL, ORM</td>
+      <td><a href="http://docs.sequelizejs.com/en/v3/" target="_blank">Sequelize</a></td>
+      <td>Promise-based ORM for Node.js</td>
+      <td><a href="https://github.com/sequelize/sequelize" target="_blank">sequelize/sequelize</a></td>
+      <td>9,500+</td>
+    </tr>
+    <tr>
       <td>Features</td>
       <td><a href="#" target="_blank">&lt;lib-name&gt;</a></td>
       <td>Template for next row</td>
