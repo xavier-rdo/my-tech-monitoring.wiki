@@ -31,3 +31,4 @@
 * [File upload with React.js and Node.js](https://medium.com/ecmastack/uploading-files-with-react-js-and-node-js-e7e6b707f4ef)
 * [Redux 4 Ways](https://medium.com/react-native-training/redux-4-ways-95a130da0cdc) : Implementations of Thunk vs Saga vs Observable vs Redux Promise Middleware in 10 minutes.
 * [Marmelab's Javascript-boilerplate](https://github.com/marmelab/javascript-boilerplate) : Node.js+Koa.js+PostgreSQL+React.js+Webpack+Mocha+Makefile, a starter kit for new apps
+* [Marmelab - A Better File Structure for React/Redux Apps](https://marmelab.com/blog/2015/12/17/react-directory-structure.html)
