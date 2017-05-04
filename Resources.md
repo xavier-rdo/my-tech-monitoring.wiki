@@ -32,3 +32,4 @@
 * [Redux 4 Ways](https://medium.com/react-native-training/redux-4-ways-95a130da0cdc) : Implementations of Thunk vs Saga vs Observable vs Redux Promise Middleware in 10 minutes.
 * [Marmelab's Javascript-boilerplate](https://github.com/marmelab/javascript-boilerplate) : Node.js+Koa.js+PostgreSQL+React.js+Webpack+Mocha+Makefile, a starter kit for new apps
 * [Marmelab - A Better File Structure for React/Redux Apps](https://marmelab.com/blog/2015/12/17/react-directory-structure.html)
+* [A starter boilerplate for a universal webapp using express, react, redux, webpack, and react-transform](https://github.com/erikras/react-redux-universal-hot-example)
