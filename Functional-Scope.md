@@ -60,6 +60,24 @@
     <td>Yes</td>
     <td>Edit my account</td>
   </tr>
+  <tr>
+    <td>GET</td>
+    <td>/api/technical-resources</td>
+    <td>No</td>
+    <td>Universal resources. Pagination. Search (label, tags, tools).</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>/api/technical-resources/:id</td>
+    <td>No</td>
+    <td>@todo later: Introduce slug instead of id. 404 if not found.</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>/api/my-technical-resources</td>
+    <td>Yes</td>
+    <td>Universal resources. Pagination. Search (label, tags, tools). Fails (401) if unauthenticated.</td>
+  </tr>
 </table>
 
 # Technical considerations : 
