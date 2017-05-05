@@ -27,6 +27,17 @@
 - as an anonymous user, i can see all web resources (who the author may be)
 - as an authenticated user, i can see the complete list of my resources, edit mines or create new ones
 
+# API endpoints
+
+<table>
+  <tr>
+    <th>Method</th>
+    <th>URI</th>
+    <th>Authenticated required?</th>
+    <th>Comment</th>
+  </tr>
+</table>
+
 # Technical considerations : 
 
     - REST API
