@@ -25,7 +25,7 @@
 ## Web resources
 
 - as an anonymous user, i can see all web resources (who the author may be)
-- as an authenticated user, i can see my resources, edit mines or create new ones
+- as an authenticated user, i can see the complete list of my resources, edit mines or create new ones
 
 # Technical considerations : 
 
