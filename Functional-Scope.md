@@ -36,6 +36,24 @@
     <th>Authenticated required?</th>
     <th>Comment</th>
   </tr>
+  <tr>
+    <td>POST</td>
+    <td>/api/signup</td>
+    <td>No</td>
+    <td>JWT set after signup</td>
+  </tr>
+  <tr>
+    <td>POST</td>
+    <td>/api/signin</td>
+    <td>No</td>
+    <td>JWT set after signin</td>
+  </tr>
+  <tr>
+    <td>PATCH</td>
+    <td>/api/users/:username</td>
+    <td>Yes</td>
+    <td>Edit my account</td>
+  </tr>
 </table>
 
 # Technical considerations : 
