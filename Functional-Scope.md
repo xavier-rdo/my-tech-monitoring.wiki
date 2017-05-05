@@ -13,6 +13,20 @@
     - Tag filtering
     - File uploads to Backend
 
+# Use cases : 
+
+## User's account
+
+- as an anonymous user, i can sign up (register)
+- as an anonymous user, i can sign in (login)
+- as an authenticated user, i can edit my account
+- as an authenticated user, i can log out
+
+## Web resources
+
+- as an anonymous user, i can see all web resources (who the author may be)
+- as an authenticated user, i can see my resources, edit mines or create new ones
+
 # Technical considerations : 
 
     - REST API
