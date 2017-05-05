@@ -78,6 +78,12 @@
     <td>Yes</td>
     <td>My personal resources. Pagination. Search (label, tags, tools). Fails (401) if unauthenticated.</td>
   </tr>
+  <tr>
+    <td>POST</td>
+    <td>/api/technical-resources</td>
+    <td>Yes</td>
+    <td></td>
+  </tr>
 </table>
 
 # Technical considerations : 
