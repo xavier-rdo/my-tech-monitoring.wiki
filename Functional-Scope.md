@@ -76,7 +76,7 @@
     <td>GET</td>
     <td>/api/my-technical-resources</td>
     <td>Yes</td>
-    <td>Universal resources. Pagination. Search (label, tags, tools). Fails (401) if unauthenticated.</td>
+    <td>My personal resources. Pagination. Search (label, tags, tools). Fails (401) if unauthenticated.</td>
   </tr>
 </table>
 
