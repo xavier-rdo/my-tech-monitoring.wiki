@@ -82,6 +82,13 @@
       <td>9,500+</td>
     </tr>
     <tr>
+      <td>API</td>
+      <td>JSON Server</td>
+      <td>Get a full fake REST API with zero coding in less than 30 seconds (seriously)</td>
+      <td><a href="https://github.com/typicode/json-server" target="_blank">typicode/json-server</a></td>
+      <td>21,000+</td>
+    </tr>
+    <tr>
       <td>Features</td>
       <td><a href="#" target="_blank">&lt;lib-name&gt;</a></td>
       <td>Template for next row</td>
