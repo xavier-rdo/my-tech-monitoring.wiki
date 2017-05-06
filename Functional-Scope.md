@@ -87,7 +87,7 @@
 
 # Technical considerations : 
 
-    - REST API
+    - REST API: error codes & labels, pagination, etc.
     - Backend API HTTP cache (Express.js/Node.js)
     - CORS (Cross Origin Resource Sharing)
     - Server Side Rendering
