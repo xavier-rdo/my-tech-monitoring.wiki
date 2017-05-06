@@ -2,6 +2,7 @@
 
 * [Postgres official image](https://hub.docker.com/_/postgres/)
 * [Initialize Postgres DB and users](http://hrb85-1-88-121-176-85.fbx.proxad.net/blog/201605291515/)
+* [Dockerize PostgreSQL](https://docs.docker.com/engine/examples/postgresql_service/#installing-postgresql-on-docker)
 
 # JWT : 
 
