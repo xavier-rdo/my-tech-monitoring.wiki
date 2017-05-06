@@ -73,7 +73,7 @@
   </tr>
   <tr>
     <td>GET</td>
-    <td>/api/technical-resources/:username</td>
+    <td>/api/users/technical-resources/:username</td>
     <td>No</td>
     <td>Technical resources for a given user. Pagination. Search (label and/or tags).</td>
   </tr>
