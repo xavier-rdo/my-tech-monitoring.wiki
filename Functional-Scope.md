@@ -88,6 +88,10 @@
 # Technical considerations : 
 
     - REST API
+    - Backend API HTTP cache (Express.js/Node.js)
     - CORS (Cross Origin Resource Sharing)
     - Server Side Rendering
     - JWT authorizations
+    - e2E testing
+    - Test Redux saga
+    - Prod, test & dev configs
