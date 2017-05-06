@@ -93,5 +93,5 @@
     - Server Side Rendering
     - JWT authorizations
     - e2E testing
-    - Test Redux saga
+    - Test Redux sagas
     - Prod, test & dev configs
