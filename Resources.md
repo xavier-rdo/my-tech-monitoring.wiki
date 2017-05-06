@@ -29,7 +29,7 @@
 * [Securing React Redux Apps With JWT Tokens (by rajaraodv)](https://medium.com/@rajaraodv/securing-react-redux-apps-with-jwt-tokens-fcfe81356ea0)
 * [React & Redux app (by rajaraodv on Github)](https://github.com/rajaraodv/react-redux-blog)
 * [CRUD with Redux (mini video series by Rem Zolotykh)](https://remzolotykh.net/tag/crud-with-redux/)
-* [CRUD with Redux (Githup repo by Rem Zolotykh)](https://github.com/Remchi/reddice)
+* [Reddice with Redux (Githup repo by Rem Zolotykh)](https://github.com/Remchi/reddice)
 * [File upload with React.js and Node.js](https://medium.com/ecmastack/uploading-files-with-react-js-and-node-js-e7e6b707f4ef)
 * [Redux 4 Ways](https://medium.com/react-native-training/redux-4-ways-95a130da0cdc) : Implementations of Thunk vs Saga vs Observable vs Redux Promise Middleware in 10 minutes.
 * [Marmelab's Javascript-boilerplate](https://github.com/marmelab/javascript-boilerplate) : Node.js+Koa.js+PostgreSQL+React.js+Webpack+Mocha+Makefile, a starter kit for new apps
