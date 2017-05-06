@@ -3,8 +3,7 @@
     - Users
     - Technical Resources : title, header (abstract, summary), resourceLink, private notes, tags, illustration (img)
     - Resource tags
-    - Resource private notes
-    - Tools (Framework, libs, Languages, etc.). A technical resource can deal with many tools (m:m)
+    - Resource private notes (a user can post private notes about his/her own resources)
 
 # Functionalities : 
 
@@ -76,7 +75,7 @@
     <td>GET</td>
     <td>/api/technical-resources/:username</td>
     <td>No</td>
-    <td>Technical resources for a given user. Pagination. Search (label, tags, tools).</td>
+    <td>Technical resources for a given user. Pagination. Search (label and/or tags).</td>
   </tr>
   <tr>
     <td>POST</td>
