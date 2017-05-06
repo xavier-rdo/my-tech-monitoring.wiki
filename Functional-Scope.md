@@ -37,19 +37,19 @@
   </tr>
   <tr>
     <td>POST</td>
-    <td>/api/signup</td>
+    <td>/api/users/signup</td>
     <td>No</td>
     <td>JWT must be set after signup</td>
   </tr>
   <tr>
     <td>POST</td>
-    <td>/api/signin</td>
+    <td>/api/users/signin</td>
     <td>No</td>
     <td>JWT must be set after signin</td>
   </tr>
   <tr>
     <td>GET</td>
-    <td>/api/logout</td>
+    <td>/api/users/logout</td>
     <td>Yes</td>
     <td>JWT must be unset after logout. Fail silently if user is not authenticated</td>
   </tr>
