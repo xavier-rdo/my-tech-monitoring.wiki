@@ -74,9 +74,9 @@
   </tr>
   <tr>
     <td>GET</td>
-    <td>/api/my-technical-resources</td>
-    <td>Yes</td>
-    <td>My personal resources. Pagination. Search (label, tags, tools). Fails (401) if unauthenticated.</td>
+    <td>/api/technical-resources/:username</td>
+    <td>No</td>
+    <td>Technical resources for a given user. Pagination. Search (label, tags, tools).</td>
   </tr>
   <tr>
     <td>POST</td>
