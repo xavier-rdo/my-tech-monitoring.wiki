@@ -48,10 +48,10 @@
     <td>JWT must be set after signin</td>
   </tr>
   <tr>
-    <td>GET</td>
-    <td>/api/users/logout</td>
+    <td><strike>GET</strike></td>
+    <td><strike>/api/users/logout</strike></td>
     <td>Yes</td>
-    <td>JWT must be unset after logout. Fail silently if user is not authenticated</td>
+    <td>Logout is handled on the Frontend if JWT is persisted in browser storage</td>
   </tr>
   <tr>
     <td>PATCH</td>
