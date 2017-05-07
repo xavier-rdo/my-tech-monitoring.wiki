@@ -25,6 +25,7 @@
 * [React official](https://facebook.github.io/react/)
 * [React Dev Tools (Chrome ext.)](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
 * [`create-react-app` (Github)](https://github.com/facebookincubator/create-react-app)
+* [React Router](https://github.com/ReactTraining/react-router) : `react-router`, `react-router-dom` & `react-router-native`
 * [A Guide for Building a Redux CRUD app (by rajaraodv)](https://medium.com/@rajaraodv/a-guide-for-building-a-react-redux-crud-app-7fe0b8943d0f)
 * [Securing React Redux Apps With JWT Tokens (by rajaraodv)](https://medium.com/@rajaraodv/securing-react-redux-apps-with-jwt-tokens-fcfe81356ea0)
 * [React & Redux app (by rajaraodv on Github)](https://github.com/rajaraodv/react-redux-blog)
