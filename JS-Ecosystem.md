@@ -103,6 +103,13 @@
       <td>2,200+</td>
     </tr>
     <tr>
+      <td>Type checking</td>
+      <td><a href="Flow is a static typechecker for JavaScript." target="_blank">Flow</a></td>
+      <td>Flow is a static typechecker for JavaScript</td>
+      <td><a href="https://github.com/facebook/flow" target="_blank">facebook/flow</a></td>
+      <td>11,500+</td>
+    </tr>
+    <tr>
       <td>Features</td>
       <td><a href="#" target="_blank">&lt;lib-name&gt;</a></td>
       <td>Template for next row</td>
