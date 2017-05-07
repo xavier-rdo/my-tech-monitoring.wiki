@@ -47,7 +47,7 @@
       <td>1,000+</td>
     </tr>
     <tr>
-      <td>Express, Node, Api, REST</td>
+      <td>Express, Node, API, REST</td>
       <td><a href="https://loopback.io/" target="_blank">LoopBack</a></td>
       <td>The Node.js API Framework</td>
       <td><a href="https://github.com/strongloop/loopback/#" target="_blank">strongloop/loopback</a></td>
@@ -87,6 +87,13 @@
       <td>Get a full fake REST API with zero coding in less than 30 seconds (seriously)</td>
       <td><a href="https://github.com/typicode/json-server" target="_blank">typicode/json-server</a></td>
       <td>21,000+</td>
+    </tr>
+    <tr>
+      <td>Node.js, Config, Env</td>
+      <td>Node-config</td>
+      <td>Configure your Node.js Applications (env: prod, test, dev, etc.)</td>
+      <td><a href="https://github.com/lorenwest/node-config" target="_blank">lorenwest/node-config</a></td>
+      <td>2,200+</td>
     </tr>
     <tr>
       <td>Features</td>
