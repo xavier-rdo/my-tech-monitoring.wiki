@@ -55,9 +55,15 @@
   </tr>
   <tr>
     <td>PATCH</td>
-    <td>/api/users/:username</td>
+    <td>/api/users</td>
     <td>Yes</td>
-    <td>Edit my account</td>
+    <td>Edit my account (no user identifier param, as information is available in JWT)</td>
+  </tr>
+  <tr>
+    <td>PATCH</td>
+    <td>/api/users/reset-password</td>
+    <td>Yes</td>
+    <td>Edit my password (no user identifier param, as information is available in JWT)</td>
   </tr>
   <tr>
     <td>GET</td>
