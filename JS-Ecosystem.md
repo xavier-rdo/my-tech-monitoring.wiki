@@ -110,6 +110,13 @@
       <td>11,500+</td>
     </tr>
     <tr>
+      <td>Tests</td>
+      <td><a href="https://facebook.github.io/jest/" target="_blank">Jest</a></td>
+      <td>Painless JavaScript Testing</td>
+      <td><a href="https://github.com/facebook/jest" target="_blank">facebook/jest</a></td>
+      <td>9,600+</td>
+    </tr>
+    <tr>
       <td>Features</td>
       <td><a href="#" target="_blank">&lt;lib-name&gt;</a></td>
       <td>Template for next row</td>
