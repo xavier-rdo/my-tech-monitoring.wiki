@@ -12,6 +12,13 @@
   </thead>
   <tbody>
     <tr>
+      <td>Javascript, Various</td>
+      <td><a href="https://lodash.com/" target="_blank">Lodash</a></td>
+      <td>A modern JavaScript utility library delivering modularity, performance & extras.</td>
+      <td><a href="https://github.com/lodash/lodash" target="_blank">lodash/lodash</a></td>
+      <td>23,000+</td>
+    </tr>
+    <tr>
       <td>PostgreSQL, ORM</td>
       <td><a href="http://bookshelfjs.org/" target="_blank">Bookshelf.js</a></td>
       <td>Bookshelf is a JavaScript ORM for Node.js, built on the Knex SQL query builder.</td>
