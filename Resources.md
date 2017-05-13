@@ -10,6 +10,7 @@
 * [Secure Your React & Redux App with JWT (Auth0)](https://auth0.com/blog/secure-your-react-and-redux-app-with-jwt-authentication/)
 * [Building a React/Redux App with JSON Web Token (JWT) Authentication](http://blog.slatepeak.com/build-a-react-redux-app-with-json-web-token-jwt-authentication/)
 * [Securing React Redux Apps With JWT Tokens (by rajaraodv)](https://medium.com/@rajaraodv/securing-react-redux-apps-with-jwt-tokens-fcfe81356ea0)
+* [Authentication in React Application](https://vladimirponomarev.com/blog/authentication-in-react-apps-jwt)
 
 # Node.js & Express
 
